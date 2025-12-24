@@ -1,0 +1,6 @@
+@StudentManagementSystemReact.Server_HostAddress = http://localhost:5125
+
+GET {{StudentManagementSystemReact.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

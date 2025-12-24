@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11304.174 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "studentmanagementsystemreact.client", "studentmanagementsystemreact.client\studentmanagementsystemreact.client.esproj", "{8F3F792A-315B-96B2-E79E-B684133D97D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StudentManagementSystemReact.Server", "StudentManagementSystemReact.Server\StudentManagementSystemReact.Server.csproj", "{C37CBEAE-3505-424D-A273-1010E64FD253}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8F3F792A-315B-96B2-E79E-B684133D97D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F3F792A-315B-96B2-E79E-B684133D97D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F3F792A-315B-96B2-E79E-B684133D97D8}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{8F3F792A-315B-96B2-E79E-B684133D97D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F3F792A-315B-96B2-E79E-B684133D97D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F3F792A-315B-96B2-E79E-B684133D97D8}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{C37CBEAE-3505-424D-A273-1010E64FD253}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C37CBEAE-3505-424D-A273-1010E64FD253}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C37CBEAE-3505-424D-A273-1010E64FD253}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C37CBEAE-3505-424D-A273-1010E64FD253}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F5803012-AB46-45A8-96F6-382DFA1A2A86}
+	EndGlobalSection
+EndGlobal
